@@ -1,0 +1,36 @@
+{
+  "name": "hidden-cam-detection",
+  "version": "1.0.0",
+  "description": "Hidden camera detection system using WiFi, Bluetooth, and thermal scanning",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "nodemon server/index.js",
+    "python-service": "python python-service/thermal_detector.py",
+    "install-python-deps": "pip install -r python-service/requirements.txt"
+  },
+  "keywords": [
+    "security",
+    "camera-detection",
+    "wifi",
+    "bluetooth",
+    "thermal"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@abandonware/noble": "^1.9.2-26",
+    "axios": "^1.6.2",
+    "bcryptjs": "^2.4.3",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "noble": "^0.0.2",
+    "node-wifi": "^2.0.15"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}

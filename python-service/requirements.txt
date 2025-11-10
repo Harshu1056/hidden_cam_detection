@@ -1,0 +1,8 @@
+Flask
+Flask-CORS
+numpy
+opencv-python
+Pillow
+torch
+torchvision
+scikit-learn
